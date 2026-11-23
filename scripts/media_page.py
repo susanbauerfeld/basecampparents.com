@@ -21,6 +21,15 @@ SITE = sys.argv[1] if len(sys.argv) > 1 else "."
 # "play": False leaves the play button off the thumbnail, for articles.
 APPEARANCES = [
     {
+        "title": "Susan and Chris talk to the Toronto Sun about how to help kids when a marriage is strained",
+        "segment": "Sex Files: Is your marriage making your child anxious?",
+        "outlet": "Toronto Sun · Article",
+        "url": "https://torontosun.com/life/sex-files/sex-files-is-your-marriage-making-your-child-anxious",
+        "image": "toronto-sun-marriage-anxious-child.jpg",
+        "play": False,
+        "action": "Read the article",
+    },
+    {
         "title": "Chris in Parade magazine",
         "segment": "We Asked 3 Child Psychologists What Skill Every Child Should Learn Outside the Classroom—They All Said the Same Thing",
         "outlet": "Parade · Article",
