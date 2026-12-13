@@ -21,7 +21,15 @@ SITE = sys.argv[1] if len(sys.argv) > 1 else "."
 # "play": False leaves the play button off the thumbnail, for articles.
 APPEARANCES = [
     {
-        "title": "Susan and Chris talk to Psychology Today about what happens when parents worry less",
+        "title": "Susan & Chris with Dr. Sheryl of Good Inside - Video version",
+        "segment": "Are We Helping Our Teenagers or Holding Them Back?",
+        "outlet": "Good Inside · YouTube",
+        "url": "https://www.youtube.com/watch?v=nmAunRb7Kg8&t=229s",
+        "image": "good-inside-helping-teenagers.jpg",
+        "action": "Watch the episode",
+    },
+    {
+        "title": "Psychology Today - First of two articles on Base Camp Parenting",
         "segment": "What Happens When Parents Worry Less?",
         "outlet": "Psychology Today · Article",
         "url": "https://www.psychologytoday.com/us/blog/singletons/202611/what-happens-when-parents-worry-less",
